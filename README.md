@@ -1,7 +1,5 @@
 # E-COMMERCE_WEBSITE
 
-# 🛒 E-Commerce Website
-
 A full-stack E-Commerce web application built using **React.js** for the frontend and **Django** for the backend. The project aims to provide a structured and user-friendly online shopping experience with a modern frontend and a Python-powered backend.
 
 <p align="center">
@@ -13,7 +11,7 @@ A full-stack E-Commerce web application built using **React.js** for the fronten
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project combines React.js and Django to develop a full-stack e-commerce application.
 
@@ -21,7 +19,7 @@ The frontend handles the user interface and client-side interactions, while the 
 
 The application follows a frontend-backend architecture, keeping the presentation layer separate from the backend services.
 
-## 🏗️ Architecture
+##  Architecture
 
 ```text
              E-COMMERCE APPLICATION
@@ -39,7 +37,7 @@ The application follows a frontend-backend architecture, keeping the presentatio
                     Database
 ```
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technology |
 |---|---|
@@ -49,7 +47,7 @@ The application follows a frontend-backend architecture, keeping the presentatio
 | Database | [Add your database] |
 | Version Control | Git & GitHub |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 E-COMMERCE_WEBSITE/
@@ -70,7 +68,7 @@ E-COMMERCE_WEBSITE/
 └── LICENSE
 ```
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 Follow these steps to run the application locally.
 
@@ -142,7 +140,7 @@ npm run dev
 
 If your project uses a different start script, use the corresponding command.
 
-## ✨ Features
+##  Features
 
 Add the actual implemented features here:
 
@@ -157,14 +155,14 @@ Add the actual implemented features here:
 
 *The checklist above is a feature checklist, not a claim that every feature is already implemented.*
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Enhance the user experience and responsive design.
 - Improve backend API performance and security.
 - Introduce additional e-commerce functionalities.
 - Implement comprehensive testing.
 
-## 👨‍💻 Developer
+##  Developer
 
 **Arabinda Samal**
 
