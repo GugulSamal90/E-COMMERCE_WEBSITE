@@ -149,8 +149,6 @@ Add the actual implemented features here:
 - [ ] Product Details
 - [ ] Shopping Cart
 - [ ] Order Management
-- [ ] Payment Integration
-- [ ] Admin Dashboard
 - [ ] Responsive User Interface
 
 *The checklist above is a feature checklist, not a claim that every feature is already implemented.*
